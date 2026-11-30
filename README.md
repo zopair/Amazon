@@ -272,3 +272,7 @@ Enterprise customization could add multi-book orchestration, approval records, r
 Project authorship and attribution: **Aly Hussein Zopair (علي حسين زبير ALY HUSSEIN ZOPAIR)**.
 
 This authorship notice does not create a software license or grant rights to third-party libraries, fonts, or artwork. Every included or externally sourced asset must retain its applicable license and rights evidence.
+
+---
+
+**Ownership certificate:** [ZOP-2026-031](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-031) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
