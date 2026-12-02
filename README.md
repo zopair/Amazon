@@ -185,7 +185,7 @@ A successful pipeline run writes:
 - The sample and production JSON configurations currently set `line_width_pt` to 9.0, while `series_defaults.json` and the artwork quality workflow use 2.4 pt. This configuration drift must be reconciled before treating a series-wide line-width standard as locked.
 - The generator rasterizes English subject-name labels into the artwork, while `artwork_generation_spec.json` currently declares `allow_text: false`. The quality auditor does not detect or enforce this text rule. Resolve this mismatch before relying on the artwork specification as a fully enforced contract.
 - The main PDF pipeline now requires an explicit `build_mode`. A `production_candidate` build is rejected before output creation unless the artwork specification is marked `approved` and `commercial_50_artwork_release_authorized` is exactly `true`. This is a fail-closed build gate, not publication authorization; metadata, rights, KDP Print Previewer, and owner publication decisions remain separate.
-- The 100-page configuration's `author` is `Satisflo`, while the 24-page sample leaves the author blank. Publishing metadata must be explicitly reviewed and aligned before submission.
+- Both the 24-page sample and 100-page production configuration record the owner-provided author name `Aly Hussein Fekry Zopair`. A separate publishing imprint/brand remains unconfirmed; this metadata update does not authorize a production build or KDP submission.
 
 ### GitHub Actions workflows
 
@@ -259,7 +259,7 @@ A successful Inspector Tests workflow is not proof that a new PDF build or KDP u
 1. Reconcile the 2.4 pt versus 9.0 pt line-width configuration.
 2. Reconcile the artwork specification's no-text rule with the generator's rasterized subject labels.
 3. Wire remaining print-preview, rights, metadata, and publication approval evidence into a separate release record before commercial use.
-4. Confirm the intended publishing author/imprint and align every book configuration and cover.
+4. Confirm any separate publishing imprint/brand and align KDP metadata and cover before submission; the author name has been supplied by the owner.
 5. Complete visual originality, similarity, rights-provenance, and full-volume review for every design.
 6. Validate every final PDF in the official KDP Print Previewer and confirm current KDP requirements before upload.
 7. Resolve the draft licensing proposal in PR #21; until an approved change is merged, the MIT license in `LICENSE` remains the repository's published license.
@@ -268,7 +268,7 @@ Enterprise customization could add multi-book orchestration, approval records, r
 
 ## Intellectual Property & Authorship
 
-Project authorship and attribution: **Aly Hussein Zopair (علي حسين زبير ALY HUSSEIN ZOPAIR)**.
+Project authorship and attribution: **Aly Hussein Fekry Zopair (على حسين فكرى زبير)**.
 
 This authorship notice does not create a software license or grant rights to third-party libraries, fonts, or artwork. Every included or externally sourced asset must retain its applicable license and rights evidence.
 
