@@ -252,7 +252,7 @@ A successful Inspector Tests workflow is not proof that a new PDF build or KDP u
 | Owner-controlled resume | Implemented through issue labels and manual approval-note validation |
 | KDP publishing | Not integrated; no automatic account access or publication |
 | Release governance | Explicit fail-closed production-candidate build gate; remaining print-preview, rights, metadata, and publication gates still require human review |
-| License | No root `LICENSE` file was present in the reviewed repository tree; redistribution terms should be clarified |
+| License | Root `LICENSE` currently applies the MIT License; draft PR #21 proposes different terms and remains unmerged pending the owner's legal decision |
 
 ### Readiness gaps before commercial use
 
@@ -262,7 +262,7 @@ A successful Inspector Tests workflow is not proof that a new PDF build or KDP u
 4. Confirm the intended publishing author/imprint and align every book configuration and cover.
 5. Complete visual originality, similarity, rights-provenance, and full-volume review for every design.
 6. Validate every final PDF in the official KDP Print Previewer and confirm current KDP requirements before upload.
-7. Add an explicit project license only after confirming the intended licensing terms and third-party obligations.
+7. Resolve the draft licensing proposal in PR #21; until an approved change is merged, the MIT license in `LICENSE` remains the repository's published license.
 
 Enterprise customization could add multi-book orchestration, approval records, rights provenance, catalog-level duplicate analysis, richer QA reporting, and additional print profiles without introducing paid services into the core pipeline.
 
@@ -271,3 +271,7 @@ Enterprise customization could add multi-book orchestration, approval records, r
 Project authorship and attribution: **Aly Hussein Zopair (علي حسين زبير ALY HUSSEIN ZOPAIR)**.
 
 This authorship notice does not create a software license or grant rights to third-party libraries, fonts, or artwork. Every included or externally sourced asset must retain its applicable license and rights evidence.
+
+---
+
+**Ownership certificate:** [ZOP-2026-031](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-031) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
