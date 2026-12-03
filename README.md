@@ -111,7 +111,7 @@ python -m scripts.pipeline \
   --output-dir build/production
 ```
 
-This command currently fails closed: the artwork specification must have `status: approved` and `pilot.commercial_50_artwork_release_authorized: true`. Those markers must only be changed after the owner has completed the required visual, rights, and standards decisions. If the gate later passes, the outputs are labeled `PRODUCTION-CANDIDATE` and are not submitted to KDP. The production configuration currently contains the author value `Satisflo`; verify that publishing metadata before any future publishing decision.
+This command currently fails closed: the artwork specification must have `status: approved` and `pilot.commercial_50_artwork_release_authorized: true`. Those markers must only be changed after the owner has completed the required visual, rights, and standards decisions. If the gate later passes, the outputs are labeled `PRODUCTION-CANDIDATE` and are not submitted to KDP. Both sample and production configurations use the owner-provided author name `Aly Hussein Fekry Zopair`. A separate publishing imprint/brand remains unconfirmed.
 
 ### Run the complete test suite
 
@@ -162,7 +162,7 @@ Do not put personal access tokens, KDP login credentials, or publishing account 
 | File | Purpose |
 |---|---|
 | `config/book_meta.json` | 24-page Fruit Friends review sample (`build_mode: sample`) |
-| `config/book_meta.production.json` | 100-page / 50-design production candidate (`build_mode: production_candidate`); author currently set to `Satisflo` |
+| `config/book_meta.production.json` | 100-page / 50-design production candidate (`build_mode: production_candidate`); author is `Aly Hussein Fekry Zopair`; publishing imprint/brand remains unconfirmed |
 | `config/series_defaults.json` | Shared trim, page-count, artwork, and series defaults |
 | `config/themes.json` | Six supported theme categories and example subjects |
 | `config/production_policy.json` | Machine-readable originality, print, metadata, and release policy |
